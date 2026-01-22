@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**angeloantoniou/angeloantoniou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Hello, GitHub! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Angelo, a student at Brigham Young University-Idaho interested in joining a Cybersecurity compnay.Welcome to my GitHub profile!
+
+ About Me
+
+- I'm Cybersecutity Major and currently working on my PSAA.
+- My goal is to hopefully get a job in Cyber I love working in a soc.
+- Ask me aboutn anything I am a open book.
+
+ Technologies and Tools
+
+- Proficient in: Security Onion, Wireshark, Python, and as you can see fromn my profile. Web Design and Develpoment. 
+- Skills: My Mangerial skills are top notch along with my ability to work with others.
+
+ Let's Connect!
+
+- Here is my [LinkedIn](Your LinkedIn Profile Link) profile
+
+Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
